@@ -5,7 +5,7 @@ Code for the numerical experiments of
 > D. Goldsztajn and K. Avrachenkov, *Learning near-optimal policies for weakly coupled Markov decision processes*.
 
 The experiments compare the policy proposed in the paper with the ID policy of Hong et al. (2025),
-Zhang et al. (2026) and Wu et al. (2026), with known and with unknown problem data.
+Zhang et al. (2025) and Wu et al. (2026), with known and with unknown problem data.
 
 The code was written by Claude (Sonnet 5.5 and Opus 5.5) and checked by the authors.
 
